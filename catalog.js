@@ -75,8 +75,8 @@ const catalogData = {
   // (F) 150 GENRE MUSIK (MAX 8)
   genre: [
     "1. Pop Modern", "2. Pop Ballad", "3. Pop Rock", "4. Synth-Pop", "5. Indie Pop", "6. Dream Pop", "7. K-Pop", "8. J-Pop",
-    "9. Dangdut Koplo", "10. Dangdut Modern", "11. Dangdut Remix / Funkot", "12. Dangdut Klasik", "13. Campursari", "14. Pop Jawa",
-    "15. Keramat / Gambus", "16. Keroncong Modern", "17. Indo Pop 2000s", "18. Rock Klasik (Classic Rock)", "19. Hard Rock",
+    "9. Dangdut Koplo", "10. Dangdut Modern", "11. Dangdut Remix / Funkot", "12. symponic metal", "13. Campursari", "14. Pop Jawa",
+    "15. alternative metal", "16. Keroncong Modern", "17. Indo Pop 2000s", "18. Rock Klasik (Classic Rock)", "19. Hard Rock",
     "20. Alternative Rock", "21. Indie Rock", "22. Progressive Rock", "23. Psychedelic Rock", "24. Post-Rock", "25. Math Rock",
     "26. Garage Rock", "27. Stoner Rock", "28. Southern Rock", "29. Blues Rock", "30. Glam Rock", "31. Soft Rock",
     "32. Heavy Metal", "33. Thrash Metal", "34. Death Metal", "35. Technical Death Metal", "36. Melodic Death Metal",
